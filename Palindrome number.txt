@@ -1,0 +1,26 @@
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+        int N = sc.nextInt();
+        int s = N;
+        int r = 0;
+        
+        
+        while(N > 0){
+          int last = N % 10;
+            r = (r*10) + last;
+            N=N/10;
+        }
+        if(r == s){
+            System.out.println("true");
+        }else{
+            System.out.println("false");
+        }
+        
+    }
+    
+}

@@ -1,0 +1,24 @@
+import java.util.Scanner;
+
+public class Solution {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int amount = sc.nextInt();
+        sc.nextLine(); 
+        String noteStatus = sc.nextLine().trim();
+        
+        boolean validWithdrawal = false;
+        
+        if (noteStatus.equals("available")) {
+            validWithdrawal = (amount % 100 == 0);
+        } else {
+            validWithdrawal = (amount % 500 == 0);
+        }
+        
+        if (validWithdrawal) {
+            System.out.println("Amount " + amount + " can be withdrawn");
+        } else {
+            System.out.println("Enter amount in multiples of 500");
+        }
+    }
+}

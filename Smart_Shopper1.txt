@@ -1,0 +1,22 @@
+import java.io.*;
+import java.util.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int cost1 = sc.nextInt(), int  quantity1 = sc.nextInt();
+        int cost2 = sc.nextInt(), int  quantity2 = sc.nextInt();
+        int cost3 = sc.nextInt(), int  quantity3 = sc.nextInt();
+        int budget = sc.nextInt();
+        
+        double beforetax = (cost1 * quantity1) + (cost1 * quantity1) + (cost1 * quantity1);
+        double aftertax = beforetax (beforetax * 0.10);
+        System.out.printf("Total beforebudget .2f%" beforebudget );
+        System.out.printf("Total afterbudget .2f%" afterbudget );
+        
+        if()
+        
+        
+    }
+}
